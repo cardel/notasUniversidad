@@ -189,20 +189,19 @@ quedan disponibles después para volver sobre el tema.
    la anotación se escribe `?` y el tipo se deduce, qué es una variable de
    tipo y cuándo dos partes del programa tienen que llevar la misma, cómo se
    genera el sistema de ecuaciones de un programa ecuación por ecuación, cómo
-   se resuelve ese sistema unificando, y qué tipo infiere el interpretador
-   para una expresión dada. La de ecuaciones sube de una sola ecuación hasta
-   cinco, y la de unificación cierra con el chequeo de ocurrencia, que es lo
-   que hace fallar a `proc (? x) (x x)`.
+   se resuelve ese sistema con una sustitución que crece al unificar, y qué
+   tipo infiere el interpretador para una expresión dada. La de ecuaciones sube
+   de una sola ecuación hasta cinco, y la de unificación cierra con el chequeo
+   de ocurrencia, que es lo que hace fallar a `proc (? x) (x x 3)`.
 
 11. [Ejercicios de la clase 10: objetos](../../actividades/flp/objetos/index.md)
-   Cinco actividades sobre los dos interpretadores de objetos. Las tres
-   primeras van por la gramática nueva con `class`, `method`, `new` y `send`,
-   por lo que queda en memoria al construir un objeto en cada representación, y
-   por el marco que arma un método, donde los campos entran por referencia y de
-   ahí que un `set` adentro cambie el objeto. Las dos últimas son las largas:
-   de dónde arranca la búsqueda en un `send` frente a un `super`, y qué cambia
-   al pasar a la representación plana, con los dos programas donde los dos
-   interpretadores dejan de coincidir.
+   Cinco actividades sobre el interpretador de objetos. La primera va por la
+   gramática nueva con `class`, `method`, `new` y `send`, y la segunda por el
+   despacho dinámico: en qué clase busca un `send` y en cuál un `super`. Las
+   otras tres miran por dentro: qué celdas reserva `new` y qué campos ve cada
+   método, cómo reúne una clase los campos y los métodos del padre con los
+   suyos al declararse, y el ambiente que arma un envío, donde los campos
+   entran por referencia y de ahí que un `set` adentro cambie el objeto.
 
 ## Ejercicios de clase
 
